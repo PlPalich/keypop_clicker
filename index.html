@@ -1,0 +1,113 @@
+<!doctype html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8" />
+    <title>k_pop_clicker</title>
+    
+    
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){
+            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=109490557', 'ym');
+
+        ym(109490557, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/109490557" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
+
+    <script src="/sdk.js"></script>
+    <script src="./js/configurations/config.js"></script>
+    <script src="./js/configurations/preloadConfig.js"></script>
+    <script src="./js/configurations/clickZoneConfig.js"></script>
+    <script src="./js/configurations/shopConfig.js"></script>
+    <script src="./js/groupPersons/demon.js"></script>
+    <script src="./js/configurations/demonPenaltyConfig.js"></script>
+    <script src="./js/configurations/shop.js"></script>
+    <script src="./js/configurations/locales.js"></script>
+    <script src="./js/configurations/flyingNumbersConfig.js"></script>
+    <script src="./js/configurations/dangerBarConfig.js"></script>
+    <script src="./js/configurations/comboBarConfig.js"></script>
+    <script src="./js/configurations/defendConfig.js"></script>
+    <script src="./js/configurations/audioConfig.js"></script>
+    <script src="./js/configurations/ratingConfig.js"></script>
+    <script src="./js/systems/FlyingNumberEffect.js"></script>
+    <script src="./js/helpers/numberNormalizer.js"></script>
+    <script src="./js/helpers/localeManager.js"></script>
+    <script src="./js/systems/shopSystem.js"></script>
+    <script src="./js/phaser.min.js"></script>
+    <script src="./js/systems/DataManager.js"></script>
+    <script src="./js/systems/DangerBarController.js"></script>
+    <script src="./js/systems/comboBarController.js"></script>
+    <script src="./js/systems/tutorialSystem.js"></script>
+    <script src="./js/systems/DemonPenaltySequence.js"></script>
+    <script src="./js/systems/clickZone.js"></script>
+    <script src="./js/systems/defendSystem.js"></script>
+    <script src="./js/systems/BalancePanel.js"></script>
+    <script src="./js/GameData.js"></script>
+    <script src="./js/preloadScene.js"></script>
+    <script src="./js/groupPersons/first.js"></script>
+    <script src="./js/groupPersons/second.js"></script>
+    <script src="./js/groupPersons/third.js"></script>
+    <script src="./js/systems/audioManager.js"></script>
+    <script src="./js/systems/ratingScene.js"></script>
+    <script src="./js/mainScene.js"></script>
+    <script src="./js/systems/advert.js"></script>
+    <script src="./js/main.js"></script>
+    <style type="text/css">
+        body {
+            margin: 0;
+            background-color: rgba(235, 66, 187, 0.57);
+            padding: 0;
+            overflow: hidden;
+        }
+        *{
+            -webkit-touch-callout: none !important; /* iOS Safari */
+            touch-action: none !important;
+            -webkit-user-select: none !important; /* Safari */
+            -khtml-user-select: none !important; /* Konqueror HTML */
+            -moz-user-select: none !important; /* Old versions of Firefox */
+            -ms-user-select: none !important; /* Internet Explorer/Edge */
+            user-select: none !important;
+        }
+        @font-face {
+            font-family: 'Benbow_Regular';
+            src: url('./assets/fonts/Benbow_Regular.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+    </style>
+</head>
+<body>
+    <div style="font-family: 'Benbow_Regular'; position: absolute; visibility: hidden;">.</div>
+    <script>
+        document.addEventListener('contextmenu', function(event) {
+            event.preventDefault();
+        });
+
+        document.addEventListener("touchstart", (e) => e.preventDefault(), { 
+            passive: false, 
+        }); 
+    
+        const canvas = document.querySelector("canvas"); 
+        const ctx = canvas.getContext("2d"); 
+        canvas.width = window.innerWidth; 
+        canvas.height = window.innerHeight; 
+        ctx.fillStyle = "darkgreen"; 
+        ctx.fillRect(0, 0, canvas.width, canvas.height); 
+    
+        canvas.addEventListener("touchstart", (e) => { 
+            ctx.fillStyle = "darkgreen"; 
+            ctx.fillRect(0, 0, canvas.width, canvas.height); 
+    
+            for (let i = 0; i < e.touches.length; i++) { 
+            ctx.fillStyle = "red"; 
+            ctx.fillRect(e.touches[i].clientX, e.touches[i].clientY, 10, 10); 
+            } 
+        });
+    </script>
+</body>
+</html>
